@@ -1,0 +1,3 @@
+LIBRARY UE4SS.dll
+EXPORTS
+"?Realloc@FMemory@Unreal@RC@@SAPEAXPEAX_KI@Z"=realloc_mock
